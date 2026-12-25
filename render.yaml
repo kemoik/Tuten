@@ -8,8 +8,10 @@ services:
     buildCommand: cd backend && npm install
     startCommand: cd backend && node server.js
     envVars:
+      # development = Safaricom sandbox (shortcode 174379).
+      # Switch to production only with Go-Live credentials and your own shortcode.
       - key: NODE_ENV
-        value: production
+        value: development
       - key: MPESA_CONSUMER_KEY
         sync: false
       - key: MPESA_CONSUMER_SECRET
